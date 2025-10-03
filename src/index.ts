@@ -255,7 +255,12 @@ type StaticProps<TErrMap extends ErrorMap> = pretty<
 >;
 
 type PlainObject<T extends BaseContext> = pretty<
-  Omit<T, ResultLikeSymbol | "is" | Exclude<RESERVED_WORDS, "code" | "message">>
+  Omit<
+    T,
+    | ResultLikeSymbol
+    | "is"
+    | Exclude<RESERVED_WORDS, "kind" | "code" | "message">
+  >
 >;
 
 /**

@@ -1,6 +1,6 @@
 {
   "name": "betterthrow",
-  "version": "1.0.0-next.2",
+  "version": "1.0.0-next.3",
   "scripts": {
     "test": "vitest",
     "lint": "eslint . --ext .ts -c eslint.config.mjs --fix",
